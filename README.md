@@ -84,6 +84,7 @@ A curated list of data breach intelligence tools, OSINT platforms, dark web moni
 - [SecurityWeek](https://www.securityweek.com/) - Enterprise security news
 - [Threatpost](https://threatpost.com/) - Security news and insights
 - [DataBreaches.net](https://www.databreaches.net/) - Breach disclosure reporting
+- [QuorumProof 2026 Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/) - Public primary-source breach and CISA KEV dataset covering 18,340 official breach filings and 510 MSP/RMM/edge KEVs
 
 ## Forums & Communities
 
