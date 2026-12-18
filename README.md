@@ -39,6 +39,7 @@ A curated list of data breach intelligence tools, OSINT platforms, dark web moni
 - [ZeroFox](https://www.zerofox.com/) - External cybersecurity platform
 - [Webhose.io](https://webhose.io/) - Dark web data feeds
 - [SpyCloud](https://spycloud.com/) - Account takeover prevention
+- [Darkwiser](https://darkwiser.com/) - Dark web monitoring for leaked credentials, infostealer logs and stolen session tokens
 
 ## OSINT Tools
 
