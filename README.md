@@ -84,6 +84,7 @@ A curated list of data breach intelligence tools, OSINT platforms, dark web moni
 - [SecurityWeek](https://www.securityweek.com/) - Enterprise security news
 - [Threatpost](https://threatpost.com/) - Security news and insights
 - [DataBreaches.net](https://www.databreaches.net/) - Breach disclosure reporting
+- [All Cyber News incidents](https://allcybernews.com/incident/) - Data breach and ransomware incident tracker with a free CSV and JSON dataset
 
 ## Forums & Communities
 
